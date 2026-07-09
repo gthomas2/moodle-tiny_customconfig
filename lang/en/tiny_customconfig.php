@@ -21,6 +21,7 @@
  * @license   https://www.gnu.org/copyleft/gpl.html GNU GPL v3 or later
  */
 $string['pluginname'] = 'Tiny custom config';
+$string['customconfig:use'] = 'Use TinyMCE custom config';
 $string['config_json'] = 'Custom config JSON (array)';
 $string['config_json_desc'] = <<<STR
 The configuration JSON that you would like to merge at run time.<br />
