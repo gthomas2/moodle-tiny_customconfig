@@ -34,9 +34,4 @@ if ($ADMIN->fulltree) {
     $desc = get_string('config_json_desc', 'tiny_customconfig');
     $setting = new admin_setting_configtextarea('tiny_customconfig/json', $name, $desc, '', PARAM_TEXT);
     $settings->add($setting);
-
-    $name = get_string('config_json', 'tiny_customconfig');
-    $desc = get_string('config_json_desc', 'tiny_customconfig');
-    $setting = new admin_setting_configtextarea('tiny_customconfig/json', $name, $desc, '', PARAM_TEXT);
-    $settings->add($setting);
 }
